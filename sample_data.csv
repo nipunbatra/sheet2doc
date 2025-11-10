@@ -1,0 +1,11 @@
+Timestamp,Email,Name,Department,Position,Years of Experience,Skills,Project Description,Certification
+2025-01-15 09:30:00,alice@example.com,Alice Johnson,Engineering,Senior Engineer,8,Python;Machine Learning;Data Analysis,Developed automated testing framework for cloud infrastructure,AWS Certified Solutions Architect
+2025-01-16 10:45:00,bob@example.com,Bob Smith,Marketing,Marketing Manager,5,SEO;Content Strategy;Analytics,Led digital marketing campaign resulting in 40% growth,Google Analytics Certified
+2025-01-17 11:20:00,carol@example.com,Carol Williams,Finance,Financial Analyst,3,Excel;SQL;Financial Modeling,Built forecasting models for quarterly revenue predictions,CFA Level 2
+2025-01-18 14:15:00,david@example.com,David Brown,Engineering,Junior Developer,2,JavaScript;React;Node.js,Created customer-facing web application with real-time updates,None
+2025-01-19 09:00:00,emma@example.com,Emma Davis,HR,HR Specialist,6,Recruitment;Employee Relations;HRIS,Streamlined onboarding process reducing time by 30%,SHRM-CP
+2025-01-20 15:30:00,frank@example.com,Frank Miller,Engineering,DevOps Engineer,7,Docker;Kubernetes;CI/CD,Implemented containerization strategy across all services,Kubernetes Certified Administrator
+2025-01-21 10:00:00,grace@example.com,Grace Wilson,Design,UX Designer,4,Figma;User Research;Prototyping,Redesigned mobile app improving user retention by 25%,Nielsen Norman Group UX Certification
+2025-01-22 13:45:00,henry@example.com,Henry Taylor,Sales,Sales Representative,1,CRM;Negotiation;Communication,Achieved 120% of quarterly sales target,Salesforce Certified
+2025-01-23 16:20:00,iris@example.com,Iris Anderson,Engineering,Data Scientist,5,Python;TensorFlow;Statistics,Built recommendation engine serving 1M+ users daily,TensorFlow Developer Certificate
+2025-01-24 11:30:00,jack@example.com,Jack Thomas,Operations,Operations Manager,10,Process Optimization;Lean Six Sigma;Supply Chain,Reduced operational costs by 15% through process improvements,Six Sigma Black Belt
